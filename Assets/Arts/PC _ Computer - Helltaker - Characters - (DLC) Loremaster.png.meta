@@ -1,0 +1,1736 @@
+fileFormatVersion: 2
+guid: a290f9d15b7d8f446b7d3d54b82db50b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5036314795783435655
+    second: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2895
+        width: 487
+        height: 612
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e672fa1e57b9fa4daae3449200284d3
+      internalID: -5036314795783435655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 2895
+        width: 138
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6a38543d8f8d44aa8b88bbb73a8413
+      internalID: 2029890697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_2
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 2895
+        width: 651
+        height: 667
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67d01f38dea2b1e45a5fddea755e8892
+      internalID: 379075278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_3
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 2895
+        width: 706
+        height: 658
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7394ada6de49fcf4884fd9ea00e64875
+      internalID: -748613800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_4
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 2895
+        width: 507
+        height: 651
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5709d67c2d9ed4fb0e0adbf9367b30
+      internalID: 625507187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_5
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 2895
+        width: 151
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0dd1049a7bb84e4498d905fcaafc724
+      internalID: -1673273951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2199
+        width: 617
+        height: 610
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f711edf2e0f00fb40b1bbbe3897d5306
+      internalID: -1326478056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_7
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 2199
+        width: 429
+        height: 683
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc64905981b9f6428002cc6b828ce57
+      internalID: -1467050346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_8
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 2199
+        width: 94
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dff5c5e53ae26240be54bba0cc30ad9
+      internalID: 363589315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_9
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 2199
+        width: 652
+        height: 689
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77aa7465a4661284b89108924b14eb3a
+      internalID: 486643263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_10
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 2199
+        width: 178
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816a73e970fa71a49ad0d921a17cea89
+      internalID: -195846758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_11
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 2199
+        width: 653
+        height: 689
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7bd059a34dbccd49a25f21198064ddd
+      internalID: -175931071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_12
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 2199
+        width: 176
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e643a4bf02d49d4f961fc69da06eb59
+      internalID: -1705099365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_13
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1514
+        width: 699
+        height: 671
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c092f54bce4f36438495c8c32fcc121
+      internalID: -2122819210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_14
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1514
+        width: 573
+        height: 632
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d547c057d7ecf45bd771dd0a3652b0
+      internalID: -1285324182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_15
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1514
+        width: 602
+        height: 659
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c363b4b7cdbd3f468771a3dc752df17
+      internalID: 475852740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_16
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 1514
+        width: 759
+        height: 571
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff6df5adf85b8d46bf545d7da6600c5
+      internalID: -358807989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_17
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 825
+        width: 634
+        height: 667
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7209a336e9b46541bc1ebe9975a865d
+      internalID: -57555892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 825
+        width: 125
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2a24bbead0c8242b96e55b652e549b
+      internalID: 1336519575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_19
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 825
+        width: 753
+        height: 685
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd184f7edc5214844add2d793ce83437
+      internalID: 718589498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_20
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 825
+        width: 129
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177ca22f4c05b6d49a4f3933002c85d8
+      internalID: -140574812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_21
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 825
+        width: 463
+        height: 660
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca562c9595b62c7448902cc30cc7f6f4
+      internalID: 213709955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_22
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 825
+        width: 130
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7db261dd6eba04ab1b1427ab9d45ce
+      internalID: 1343593691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_23
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 825
+        width: 461
+        height: 660
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77807b885f5a2fc48abd84c4559a5a8f
+      internalID: 1773364103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 108
+        width: 1019
+        height: 708
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b98da46527668419884e8adf03d6f7
+      internalID: -1472620713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_25
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 108
+        width: 507
+        height: 644
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d77a030f691cb4fbd96d4508604414
+      internalID: 837130715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_26
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 672
+        width: 249
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45456ac20fbb8a74c8c6bee2bfeb370d
+      internalID: 1308605843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_27
+      rect:
+        serializedVersion: 2
+        x: 2185
+        y: 716
+        width: 105
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03145662098f1504899262b42774d4a6
+      internalID: 1440999236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_28
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 716
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad9cb61fe56868d43981b39352472014
+      internalID: 1933785540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_29
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 716
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0db84d7a03fcd4c8e65a337e9676d7
+      internalID: -1199234733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_30
+      rect:
+        serializedVersion: 2
+        x: 2377
+        y: 711
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88705d71fc76cb843b9b30349a40f8b7
+      internalID: -654233449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_31
+      rect:
+        serializedVersion: 2
+        x: 2422
+        y: 716
+        width: 82
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486495ba25db59149841aed6b1c33d07
+      internalID: -1219758645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_32
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 716
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61a1165c84fac514087662b568a7190f
+      internalID: 1535273081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_33
+      rect:
+        serializedVersion: 2
+        x: 2552
+        y: 716
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31835c5d096bb7148bfb157f98f62344
+      internalID: 155733870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_34
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 716
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb80824a608d0664fb2fe0f4afc16636
+      internalID: -776216520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_35
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 716
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5011fc4bce20964e8e5276de1196a50
+      internalID: -1797132472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_36
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 716
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaeaac15f493da84b89c78270fe16b20
+      internalID: -2033009277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_37
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 729
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39cb93311c5520f4cad648af5ce2c3cd
+      internalID: -1732436694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_38
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 713
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4343b8d555f66b04ba3e2f496a790e1b
+      internalID: -1639654060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_39
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 677
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca70020d92a2cb42a372ab977ee6da3
+      internalID: 340015464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_40
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 672
+        width: 96
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d66d01e4f1c5e4baabd01db76bbb5e
+      internalID: 694893861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_41
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 677
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05956592cb28df24ea19948386516f55
+      internalID: -1601227159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_42
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 677
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 420c03e2dd9c13642a4bac0e32fe1241
+      internalID: -1449086992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_43
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 677
+        width: 66
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd78277c1e5b900429209fe318f83fd0
+      internalID: 180770818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_44
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 677
+        width: 69
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8aec07cc05ee96498423ce3d0ebf48c
+      internalID: -2061311620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_45
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 531
+        width: 249
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba03d7ce3cedf374883f43e59a6a9f0a
+      internalID: 109387747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_46
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 531
+        width: 248
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58b087b7e4823ba448efc60bcf7b6cf3
+      internalID: 1164693863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_47
+      rect:
+        serializedVersion: 2
+        x: 2201
+        y: 638
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 841ec12076eb0e3438af6dfffec61aca
+      internalID: 990526250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_48
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 638
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50cac50bdfd65640bb0f79689a5724f
+      internalID: 931125376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_49
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 638
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f591992e9c45de4db34ffcd3880093e
+      internalID: -1628509537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_50
+      rect:
+        serializedVersion: 2
+        x: 2317
+        y: 638
+        width: 80
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00db6291c1063b442a2af92588d9486f
+      internalID: 157319344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_51
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 638
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52da0b7a93b28945a5aeab93b537bff
+      internalID: 2024127083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_52
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 633
+        width: 129
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d33a565a0905d774182304f2d920a2e4
+      internalID: 914854982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_53
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 638
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a5c22467543554c92dfa7df126d109
+      internalID: 2007158326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_54
+      rect:
+        serializedVersion: 2
+        x: 2630
+        y: 635
+        width: 61
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ebe3e7cb8a7ad4ea83d3edbf41bdf3
+      internalID: 1418029711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_55
+      rect:
+        serializedVersion: 2
+        x: 2244
+        y: 601
+        width: 50
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5194e48234805c04b94bc1e9bcc3cced
+      internalID: -29116030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_56
+      rect:
+        serializedVersion: 2
+        x: 2301
+        y: 601
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810852e7ad0d83f44b850c1b9bb9bb66
+      internalID: 1075361364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_57
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 601
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a7862d6f46d002439b1d1cd9505b605
+      internalID: 1776791673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_58
+      rect:
+        serializedVersion: 2
+        x: 2360
+        y: 601
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d44b5d32896b2e4ba4f2c03a52b584a
+      internalID: -1337564204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_59
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 595
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a6cd6666624a247a166a1a827b089b
+      internalID: -655263218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_60
+      rect:
+        serializedVersion: 2
+        x: 2424
+        y: 601
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d316c8ba0046057489352d46f837b676
+      internalID: 12206941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_61
+      rect:
+        serializedVersion: 2
+        x: 2468
+        y: 601
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7897d167fd5f83946a44cb9093f5be4f
+      internalID: -83911114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_62
+      rect:
+        serializedVersion: 2
+        x: 2495
+        y: 601
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c4c2d71215f5e488f75fdda596a938
+      internalID: -593940523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_63
+      rect:
+        serializedVersion: 2
+        x: 2536
+        y: 601
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6809b15d2bdab4da448020929956f3
+      internalID: -1047307839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_64
+      rect:
+        serializedVersion: 2
+        x: 2572
+        y: 601
+        width: 83
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97044086bfa29864b84536e01c8cf485
+      internalID: -1803475817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_65
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 391
+        width: 249
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f04c2737783363a47abce96e4a69bf51
+      internalID: 260954826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_66
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 391
+        width: 248
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3367ce4ac73dea34ba8fda9beeb4b816
+      internalID: -36554852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_67
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 108
+        width: 146
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e50a1d9eb3cf954f91ba6652bba6bd8
+      internalID: -1699863696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_68
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 108
+        width: 249
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e14ee8f077cb7458479714b54ffef1
+      internalID: 666687766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Helltaker - Characters - (DLC) Loremaster_69
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 108
+        width: 248
+        height: 281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0265ff40e078b0848a96e27fcdb67b79
+      internalID: -969130724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 588b632c27c4a8c44a10afe87c04179a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1024.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
+    nameFileIdTable:
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_0: -5036314795783435655
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_1: 2029890697
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_10: -195846758
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_11: -175931071
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_12: -1705099365
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_13: -2122819210
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_14: -1285324182
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_15: 475852740
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_16: -358807989
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_17: -57555892
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_18: 1336519575
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_19: 718589498
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_2: 379075278
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_20: -140574812
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_21: 213709955
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_22: 1343593691
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_23: 1773364103
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_24: -1472620713
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_25: 837130715
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_26: 1308605843
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_27: 1440999236
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_28: 1933785540
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_29: -1199234733
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_3: -748613800
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_30: -654233449
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_31: -1219758645
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_32: 1535273081
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_33: 155733870
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_34: -776216520
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_35: -1797132472
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_36: -2033009277
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_37: -1732436694
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_38: -1639654060
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_39: 340015464
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_4: 625507187
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_40: 694893861
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_41: -1601227159
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_42: -1449086992
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_43: 180770818
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_44: -2061311620
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_45: 109387747
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_46: 1164693863
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_47: 990526250
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_48: 931125376
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_49: -1628509537
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_5: -1673273951
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_50: 157319344
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_51: 2024127083
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_52: 914854982
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_53: 2007158326
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_54: 1418029711
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_55: -29116030
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_56: 1075361364
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_57: 1776791673
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_58: -1337564204
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_59: -655263218
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_6: -1326478056
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_60: 12206941
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_61: -83911114
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_62: -593940523
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_63: -1047307839
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_64: -1803475817
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_65: 260954826
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_66: -36554852
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_67: -1699863696
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_68: 666687766
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_69: -969130724
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_7: -1467050346
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_8: 363589315
+      PC _ Computer - Helltaker - Characters - (DLC) Loremaster_9: 486643263
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
