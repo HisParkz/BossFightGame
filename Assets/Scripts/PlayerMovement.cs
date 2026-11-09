@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
@@ -24,6 +25,15 @@ public class PlayerMovement : MonoBehaviour
     public Transform target;
     private bool is_LockTarget;
 
+    [Header("Dash Settings")]
+    public KeyCode dash_Key = KeyCode.LeftShift;
+    public float dashSpeed = 25f;                
+    public float dashDuration = 0.2f;           
+    public float dashCooldown = 1.0f;           
+    private bool isDashing = false;
+    private float dashCooldownTimer = 0f;
+    private Vector3 dashDirection;
+
     void Start()
     {
         controller = GetComponent<CharacterController>();
@@ -32,11 +42,16 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (dashCooldownTimer > 0)
+        {
+            dashCooldownTimer -= Time.deltaTime;
+        }
         MovementHandler();
         LockTarget();
     }
     private void MovementHandler()
     {
+        if (isDashing) return;
         Move();
         if (Input.GetKeyDown(jump_Key) && controller.isGrounded)
         {
@@ -45,6 +60,11 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKeyDown(lock_Key))
         {
             is_LockTarget = !is_LockTarget;
+        }
+
+        if (Input.GetKeyDown(dash_Key) && dashCooldownTimer <= 0)
+        {
+            StartCoroutine(DashRoutine());
         }
     }
     private void Move()
@@ -84,6 +104,42 @@ public class PlayerMovement : MonoBehaviour
     private void Jump()
     {
         playerVelocity.y = Mathf.Sqrt(jumpForce * -2f * gravity);
+    }
+
+    private IEnumerator DashRoutine()
+    {
+        isDashing = true;
+        dashCooldownTimer = dashCooldown;
+
+        float horizontal = Input.GetAxisRaw("Horizontal");
+        float vertical = Input.GetAxisRaw("Vertical");
+        Vector3 inputDir = new Vector3(horizontal, 0f, vertical).normalized; // Dash Direction
+
+        if (inputDir.magnitude >= 0.1f)
+        {
+            Vector3 camF = mainCamera.transform.forward;
+            Vector3 camR = mainCamera.transform.right;
+            camF.y = 0f; camR.y = 0f;
+            dashDirection = (camF * inputDir.z + camR * inputDir.x).normalized;
+        }
+        else // If not Move Then Dash Forward
+        {
+            dashDirection = transform.forward;
+        }
+
+        float startTime = Time.time;
+
+        while (Time.time < startTime + dashDuration) // while Dashing
+        {
+            controller.Move(dashDirection * dashSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
+
+            playerVelocity.y = gravity * 0.2f * Time.deltaTime;
+            controller.Move(playerVelocity * Time.deltaTime);
+
+            yield return null; 
+        }
+
+        isDashing = false;
     }
 
     private void LockTarget()
