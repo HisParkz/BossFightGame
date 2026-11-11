@@ -6,7 +6,6 @@ public class AttackSystem : MonoBehaviour
 {
     public FactionType faction;
     public AttackType AttackType;
-    public float moveSpeed = 50f;
     public float despawnTime = 3f;
 
     [SerializeField] private ObjectPoolTemplate pool;
@@ -26,24 +25,12 @@ public class AttackSystem : MonoBehaviour
         Entity entityScript = entity.GetComponent<Entity>();
         if (entityScript == null) return;
 
-        entityScript.faction = faction;
-
-
-        Rigidbody rb = entity.GetComponent<Rigidbody>();
-        if(rb == null) { return; }
-        rb.angularVelocity = Vector3.zero;
-        rb.linearVelocity = Vector3.zero;
-
         entity.transform.rotation = Quaternion.identity;
         entity.transform.position = transform.position;
 
-        Vector3 direction = (target.position - entity.transform.position).normalized;
-        direction.y = 0;
 
-        Quaternion targetRotation = Quaternion.LookRotation(direction);
-        entity.transform.rotation = targetRotation;
-
-        rb.AddForce(direction * moveSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler, ForceMode.Impulse);
+        entityScript.faction = faction;
+        entityScript.SetDirection(target);
 
         StartCoroutine(EntityDespawn(entity));
     }

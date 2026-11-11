@@ -6,7 +6,7 @@ public class TimeManager : MonoBehaviour
     public float time_Scaler = 1f;
     public float default_Time = 1f;
     public float freeze_Time = 0f;
-    public float slow_Time = 0.5f;
+    public float slow_Time = 0.25f;
     public float fast_Time = 2f;
 
     private void Awake()
@@ -19,7 +19,17 @@ public class TimeManager : MonoBehaviour
 
         Instance = this;
     }
-
+    private void Update()
+    {
+        if (Input.GetMouseButtonDown(1))
+        {
+            OnFreezeTime();
+        }
+        if (Input.GetMouseButtonUp(1))
+        {
+            OnDefaultTime();
+        }
+    }
     public void OnDefaultTime()
     {
         time_Scaler = default_Time;
