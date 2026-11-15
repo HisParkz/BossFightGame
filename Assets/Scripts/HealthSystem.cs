@@ -1,3 +1,4 @@
+using SmallHedge.SoundManager;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
@@ -5,10 +6,13 @@ using UnityEngine.UI;
 
 public class HealthSystem : MonoBehaviour
 {
+    
     public bool is_MainCondition_To_Result = false;
     public FactionType faction;
     public float max_Health = 100f;
     private float health;
+
+    public SoundType soundType;
 
     [SerializeField] private bool is_Immortal = false;
     [SerializeField] private bool is_Dead = false;
@@ -41,10 +45,13 @@ public class HealthSystem : MonoBehaviour
         OnCheckCondition();
 
         UpdateBar(start_Health, health);
+        PlayPopUp(amount);
     }
     public void OnDecreaseHealth(float amount = 1)
     {
         if (is_Dead) { return; }
+
+        SoundManager.PlaySound(soundType, SoundManager.instance.GetSource());
 
         float start_Health = health;
 
@@ -54,6 +61,7 @@ public class HealthSystem : MonoBehaviour
         OnCheckCondition();
 
         UpdateBar(start_Health, health);
+        PlayPopUp(amount);
     }
     private void OnCheckCondition()
     {
@@ -72,11 +80,11 @@ public class HealthSystem : MonoBehaviour
 
         if (is_MainCondition_To_Result)
         {
-            if(faction == FactionType.Player)
+            if(faction == FactionType.Player && GameManager.Instance != null)
             {
                 GameManager.Instance.Event_OnLose.Invoke();
             }
-            else if(faction == FactionType.Enemy)
+            else if(faction == FactionType.Enemy && GameManager.Instance != null )
             {
                 GameManager.Instance.Event_OnWin.Invoke();
             }
@@ -120,6 +128,14 @@ public class HealthSystem : MonoBehaviour
         coroutine_Bar = StartCoroutine(LerpBar(start_Health, end_Health));
 
 
+    }
+
+    private void PlayPopUp(float amount)
+    {
+        if(PopUp.Instance != null)
+        {
+            PopUp.Instance.OnPlay(PopUp.Instance.transform, transform, amount.ToString());
+        }
     }
     IEnumerator LerpBar(float start_Health, float end_Health)
     {

@@ -7,18 +7,9 @@ namespace SmallHedge.SoundManager
     {
         Music,
         //Put sound names in here
-        Throw,
-        Charge,
-        CallBack,
-        PlayerHurt,
-        EnemyHurt,
-        EnemyShoot,
-        PowerUp,
-
-        ThowVocal,
-        ChargeVocal,
-        CallBackVocal,
-        DashVocal
-
+        Shoot,
+        Dash,
+        WaveSlash,
+        HitDamage
     }
 }

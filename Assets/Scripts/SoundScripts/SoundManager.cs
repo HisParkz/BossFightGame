@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Audio;
 
@@ -7,9 +8,14 @@ namespace SmallHedge.SoundManager
     [RequireComponent(typeof(AudioSource))]
     public class SoundManager : MonoBehaviour
     {
+        public static SoundManager instance { get; private set; }
         [SerializeField] private SoundsSO SO;
-        private static SoundManager instance = null;
+        [SerializeField] private int amount;
+
+        
         private AudioSource audioSource;
+
+        [SerializeField] private List<AudioSource> audioSource_List;
 
         private void Awake()
         {
@@ -18,10 +24,33 @@ namespace SmallHedge.SoundManager
                 instance = this;
                 audioSource = GetComponent<AudioSource>();
             }
+            Spawn(amount);
+        }
+
+        private void Spawn(int amount)
+        {
+            for (int i = 0; i < amount; i++)
+            {
+                AudioSource newSource = gameObject.AddComponent<AudioSource>();
+                audioSource_List.Add(newSource);
+            }
+        }
+
+        public AudioSource GetSource()
+        {
+            for(int i = 0; i < amount; i++)
+            {
+                if (!audioSource_List[i].isPlaying)
+                {
+                    return audioSource_List[i];
+                }
+            }
+            return null;
         }
 
         public static void PlaySound(SoundType sound, AudioSource source = null, float volume = 1, float pitch = 1)
         {
+            pitch = UnityEngine.Random.Range(0.5f, 1.5f);
             SoundList soundList = instance.SO.sounds[(int)sound];
             AudioClip[] clips = soundList.sounds;
             AudioClip randomClip = clips[UnityEngine.Random.Range(0, clips.Length)];

@@ -1,3 +1,4 @@
+using SmallHedge.SoundManager;
 using System.Collections;
 using UnityEngine;
 
@@ -29,9 +30,6 @@ public class Gun : MonoBehaviour
     {
         if (LastShootTime + ShootDelay < Time.time)
         {
-            // Use an object pool instead for these! To keep this tutorial focused, we'll skip implementing one.
-            // for more details you can see: https://youtu.be/fsDE_mO4RZM or if using Unity 2021+: https://youtu.be/zyzqA_CPz2E
-
             //ShootingSystem.Play();
 
             Vector3 direction = transform.forward;
@@ -54,6 +52,8 @@ public class Gun : MonoBehaviour
 
     private IEnumerator SpawnTrail(TrailRenderer Trail, Vector3 HitPoint, Vector3 HitNormal, float BounceDistance, bool MadeImpact)
     {
+        SoundManager.PlaySound(SoundType.Shoot, SoundManager.instance.GetSource());
+
         Vector3 startPosition = Trail.transform.position;
         Vector3 direction = (HitPoint - Trail.transform.position).normalized;
 

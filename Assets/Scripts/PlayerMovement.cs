@@ -1,9 +1,11 @@
-using UnityEngine;
+using SmallHedge.SoundManager;
 using System.Collections;
+using UnityEngine;
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
 {
+    public FactionType faction;
     private CharacterController controller;
     private Camera mainCamera;
 
@@ -33,6 +35,12 @@ public class PlayerMovement : MonoBehaviour
     private bool isDashing = false;
     private float dashCooldownTimer = 0f;
     private Vector3 dashDirection;
+
+    [Header("Knockback Settings")]
+    public float knockbackDamping = 8f;
+    public float knockBackForce = 500f;
+    public float knockUpForce = 10f;
+    private Vector3 impactVelocity;
 
     void Start()
     {
@@ -100,6 +108,16 @@ public class PlayerMovement : MonoBehaviour
 
         playerVelocity.y += gravity * Time.deltaTime * TimeManager.Instance.time_Scaler;
         controller.Move(playerVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
+
+        if (impactVelocity.sqrMagnitude > 0.01f)
+        {
+            controller.Move(impactVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
+            impactVelocity = Vector3.Lerp(impactVelocity, Vector3.zero, knockbackDamping * TimeManager.Instance.time_Scaler);
+        }
+        else
+        {
+            impactVelocity = Vector3.zero;
+        }
     }
     private void Jump()
     {
@@ -108,6 +126,7 @@ public class PlayerMovement : MonoBehaviour
 
     private IEnumerator DashRoutine()
     {
+        SoundManager.PlaySound(SoundType.Dash, SoundManager.instance.GetSource());
         isDashing = true;
         dashCooldownTimer = dashCooldown;
 
@@ -142,6 +161,19 @@ public class PlayerMovement : MonoBehaviour
         isDashing = false;
     }
 
+    public void ApplyKnockback(Vector3 direction, float force, float upwardLift = 0f)
+    {
+        direction.y = 0f;
+        direction.Normalize();
+
+        impactVelocity += direction * force;
+
+        if (upwardLift > 0f)
+        {
+            playerVelocity.y = upwardLift;
+        }
+    }
+
     private void LockTarget()
     {
         if (!is_LockTarget || target == null) { return; }
@@ -153,6 +185,27 @@ public class PlayerMovement : MonoBehaviour
             Quaternion targetRotation = Quaternion.LookRotation(targetDirection);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 15f * Time.deltaTime);
         }
+    }
 
+    private void OnCollisionEnter(Collision collision)
+    {
+        Entity entity = collision.gameObject.GetComponent<Entity>();
+        if (entity == null) { return; }
+
+        if (entity.faction != faction)
+        {
+            ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
+        }
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        Entity entity = other.gameObject.GetComponent<Entity>();
+        if (entity == null) { return; }
+
+        if (entity.faction != faction)
+        {
+            ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
+        }
     }
 }

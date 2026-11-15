@@ -23,7 +23,7 @@ public class TimeManager : MonoBehaviour
     {
         if (Input.GetMouseButtonDown(1))
         {
-            OnFreezeTime();
+            OnSlowTime();
         }
         if (Input.GetMouseButtonUp(1))
         {

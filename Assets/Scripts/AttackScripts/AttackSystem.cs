@@ -5,8 +5,7 @@ using UnityEngine;
 public class AttackSystem : MonoBehaviour
 {
     public FactionType faction;
-    public AttackType AttackType;
-    public float despawnTime = 3f;
+    public float despawnTime = 4f;
 
     [SerializeField] private ObjectPoolTemplate pool;
 
@@ -31,6 +30,7 @@ public class AttackSystem : MonoBehaviour
 
         entityScript.faction = faction;
         entityScript.SetDirection(target);
+        entityScript.PlaySFX();
 
         StartCoroutine(EntityDespawn(entity));
     }
