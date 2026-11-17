@@ -30,6 +30,14 @@ public class TimeManager : MonoBehaviour
             OnDefaultTime();
         }
     }
+    public bool IfPause()
+    {
+        if(time_Scaler <= 0)
+        {
+            return true;
+        }
+        return false;
+    }
     public void OnDefaultTime()
     {
         time_Scaler = default_Time;

@@ -20,7 +20,7 @@ public class Gun : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0) && !TimeManager.Instance.IfPause())
         {
             Shoot();
         }

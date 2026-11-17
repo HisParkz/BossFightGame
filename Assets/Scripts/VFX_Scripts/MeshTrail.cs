@@ -5,22 +5,21 @@ using UnityEngine;
 public class MeshTrail : MonoBehaviour
 {
     [Header("Time Settings")]
-    public float activeTime = 2f;              // Duration in seconds for how long the trail effect stays active
-    public float meshLifeTime = 3f;            // How long each ghost stays visible before returning to the pool
+    public float activeTime = 2f;             // Duration in seconds for how long the trail effect stays active
+    public float meshLifeTime = 3f;             // How long each ghost stays visible before returning to the pool
     private bool isTrailActive;
 
     [Header("Spawn Settings")]
-    public float meshRefreshRate = 0.1f;       // Spawn interval for generating new trail meshes
-    public Transform positionToSpawn;          // Reference transform for positioning the spawned trail
+    public float meshRefreshRate = 0.1f;        // Spawn interval for generating new trail meshes
 
     [Header("Material & Shader Settings")]
-    public Material mat;                       // Material assigned to trail objects (e.g., Fresnel/Glow shader)
-    public string shaderVarRef = "_Alpha";     // Shader reference name for animating transparency
-    public float shaderVarRate = 0.1f;         // Rate of alpha reduction per step
+    public Material mat;                        // Material assigned to trail objects (e.g., Fresnel/Glow shader)
+    public string shaderVarRef = "_Alpha";      // Shader reference name for animating transparency
+    public float shaderVarRate = 0.1f;          // Rate of alpha reduction per step
     public float shaderVarRefreshRate = 0.05f; // Step rate for the alpha fade-out loop
 
     [Header("Object Pooling Settings")]
-    public int poolSize = 30;                  // Total pre-spawned ghost objects in the pool
+    public int poolSize = 30;                   // Total pre-spawned ghost objects in the pool
     private Queue<GameObject> trailPool = new Queue<GameObject>();
     private Transform poolContainer;
 
@@ -41,7 +40,11 @@ public class MeshTrail : MonoBehaviour
 
             ghostObj.AddComponent<MeshFilter>();
             MeshRenderer mr = ghostObj.AddComponent<MeshRenderer>();
-            mr.material = mat;
+
+            if (mat != null)
+            {
+                mr.material = new Material(mat);
+            }
 
             ghostObj.SetActive(false);
             trailPool.Enqueue(ghostObj);
@@ -64,7 +67,10 @@ public class MeshTrail : MonoBehaviour
             ghostObj.transform.SetParent(poolContainer);
             ghostObj.AddComponent<MeshFilter>();
             MeshRenderer mr = ghostObj.AddComponent<MeshRenderer>();
-            mr.material = mat;
+            if (mat != null)
+            {
+                mr.material = new Material(mat);
+            }
             return ghostObj;
         }
     }
@@ -98,13 +104,18 @@ public class MeshTrail : MonoBehaviour
 
             SkinnedMeshRenderer[] skinnedMeshRenderers = GetComponentsInChildren<SkinnedMeshRenderer>();
 
-            // 1. Process Skinned Mesh Renderers using Object Pooling
+            // 1. Process Skinned Mesh Renderers (For Arm, Body, Hand, Head)
             foreach (var skinnedMesh in skinnedMeshRenderers)
             {
                 if (skinnedMesh == null) continue;
+                if (!skinnedMesh.gameObject.activeInHierarchy) continue;
 
                 GameObject ghostObj = GetPooledObject();
-                ghostObj.transform.SetPositionAndRotation(positionToSpawn.position, positionToSpawn.rotation);
+
+                // tranform local mesh
+                Transform partTransform = skinnedMesh.transform;
+                ghostObj.transform.SetPositionAndRotation(partTransform.position, partTransform.rotation);
+                ghostObj.transform.localScale = partTransform.lossyScale;
 
                 MeshFilter mf = ghostObj.GetComponent<MeshFilter>();
                 MeshRenderer mr = ghostObj.GetComponent<MeshRenderer>();
@@ -118,32 +129,6 @@ public class MeshTrail : MonoBehaviour
 
                 // Start fade out and return to pool after duration
                 StartCoroutine(AnimateAndReturn(ghostObj, mr.material, meshLifeTime));
-            }
-
-            MeshRenderer[] meshRenderers = GetComponentsInChildren<MeshRenderer>();
-
-            // 2. Process Static Mesh Renderers using Object Pooling
-            foreach (var meshRend in meshRenderers)
-            {
-                if (meshRend == null) continue;
-                if (meshRend.transform.name.Contains("Ghost")) continue;
-
-                MeshFilter mfOriginal = meshRend.GetComponent<MeshFilter>();
-                if (mfOriginal != null && mfOriginal.sharedMesh != null)
-                {
-                    GameObject ghostObj = GetPooledObject();
-                    ghostObj.transform.position = meshRend.transform.position;
-                    ghostObj.transform.rotation = meshRend.transform.rotation;
-                    ghostObj.transform.localScale = meshRend.transform.localScale;
-
-                    MeshFilter mf = ghostObj.GetComponent<MeshFilter>();
-                    MeshRenderer mr = ghostObj.GetComponent<MeshRenderer>();
-
-                    mf.mesh = mfOriginal.sharedMesh;
-
-                    ResetMaterialAlpha(mr.material);
-                    StartCoroutine(AnimateAndReturn(ghostObj, mr.material, meshLifeTime));
-                }
             }
 
             yield return new WaitForSeconds(meshRefreshRate);
@@ -165,17 +150,19 @@ public class MeshTrail : MonoBehaviour
     IEnumerator AnimateAndReturn(GameObject ghostObj, Material material, float duration)
     {
         float elapsedTime = 0f;
-        float startAlpha = material.GetFloat(shaderVarRef);
 
         while (elapsedTime < duration)
         {
             elapsedTime += shaderVarRefreshRate;
-            float currentAlpha = material.GetFloat(shaderVarRef);
 
-            if (currentAlpha > 0)
+            if (material != null)
             {
-                currentAlpha -= shaderVarRate;
-                material.SetFloat(shaderVarRef, Mathf.Max(currentAlpha, 0f));
+                float currentAlpha = material.GetFloat(shaderVarRef);
+                if (currentAlpha > 0)
+                {
+                    currentAlpha -= shaderVarRate;
+                    material.SetFloat(shaderVarRef, Mathf.Max(currentAlpha, 0f));
+                }
             }
 
             yield return new WaitForSeconds(shaderVarRefreshRate);

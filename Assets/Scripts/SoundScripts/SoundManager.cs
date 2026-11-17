@@ -8,6 +8,8 @@ namespace SmallHedge.SoundManager
     [RequireComponent(typeof(AudioSource))]
     public class SoundManager : MonoBehaviour
     {
+        public AudioMixerGroup sfx_Group;
+        public AudioMixerGroup music_Group;
         public static SoundManager instance { get; private set; }
         [SerializeField] private SoundsSO SO;
         [SerializeField] private int amount;
@@ -58,7 +60,8 @@ namespace SmallHedge.SoundManager
             // If no source is provided, use the global one
             AudioSource activeSource = source != null ? source : instance.audioSource;
 
-            activeSource.outputAudioMixerGroup = soundList.mixer;
+            //activeSource.outputAudioMixerGroup = soundList.mixer;
+            activeSource.outputAudioMixerGroup = instance.sfx_Group;
             activeSource.clip = randomClip;
             activeSource.volume = volume * soundList.volume;
             activeSource.pitch = pitch;

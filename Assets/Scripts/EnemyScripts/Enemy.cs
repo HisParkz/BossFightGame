@@ -35,7 +35,7 @@ public class Enemy : MonoBehaviour
     }
     private void Update()
     {
-        if (current_State != null)
+        if (current_State != null && !TimeManager.Instance.IfPause())
         {
             current_State.Tick(Time.deltaTime);
         }

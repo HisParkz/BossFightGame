@@ -1,10 +1,20 @@
 using SmallHedge.SoundManager;
 using System.Collections;
 using UnityEngine;
+public enum MovementState
+{
+    Idle,
+    Forward,
+    Backward,
+    Left,
+    Right
+}
 
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Movement State")]
+    public MovementState currentMovementState;
     public FactionType faction;
     private CharacterController controller;
     private Camera mainCamera;
@@ -96,8 +106,9 @@ public class PlayerMovement : MonoBehaviour
             camRight.Normalize();
 
             Vector3 moveDirection = (camForward * inputDirection.z) + (camRight * inputDirection.x);
+            UpdateMovementState(moveDirection);
 
-            if(!is_LockTarget)
+            if (!is_LockTarget)
             {
                 Quaternion targetRotation = Quaternion.LookRotation(moveDirection);
                 transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
@@ -105,8 +116,12 @@ public class PlayerMovement : MonoBehaviour
             
             controller.Move(moveDirection * moveSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
         }
+        else
+        {
+            currentMovementState = MovementState.Idle;
+        }
 
-        playerVelocity.y += gravity * Time.deltaTime * TimeManager.Instance.time_Scaler;
+            playerVelocity.y += gravity * Time.deltaTime * TimeManager.Instance.time_Scaler;
         controller.Move(playerVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
 
         if (impactVelocity.sqrMagnitude > 0.01f)
@@ -184,6 +199,32 @@ public class PlayerMovement : MonoBehaviour
         {
             Quaternion targetRotation = Quaternion.LookRotation(targetDirection);
             transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 15f * Time.deltaTime);
+        }
+    }
+
+    private void UpdateMovementState(Vector3 moveDirection)
+    {
+        if (moveDirection.magnitude < 0.1f)
+        {
+            currentMovementState = MovementState.Idle;
+            return;
+        }
+
+        Vector3 localDir = transform.InverseTransformDirection(moveDirection);
+
+        if (Mathf.Abs(localDir.z) > Mathf.Abs(localDir.x))
+        {
+            if (localDir.z > 0)
+                currentMovementState = MovementState.Forward;
+            else
+                currentMovementState = MovementState.Backward;
+        }
+        else
+        {
+            if (localDir.x > 0)
+                currentMovementState = MovementState.Right;
+            else
+                currentMovementState = MovementState.Left;
         }
     }
 
