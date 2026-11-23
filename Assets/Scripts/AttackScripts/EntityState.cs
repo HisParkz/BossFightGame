@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public abstract class EntityState : MonoBehaviour
+public abstract class EntityState 
 {
     protected Entity entity;
     public EntityState(Entity entity)

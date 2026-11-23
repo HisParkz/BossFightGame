@@ -27,8 +27,8 @@ public class AttackSystem : MonoBehaviour
         entity.transform.rotation = Quaternion.identity;
         entity.transform.position = transform.position;
 
-
         entityScript.faction = faction;
+        entityScript.target = target;
         entityScript.SetDirection(target);
         entityScript.PlaySFX();
 

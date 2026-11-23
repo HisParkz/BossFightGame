@@ -47,6 +47,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 dashDirection;
 
     [Header("Knockback Settings")]
+    public bool can_Knockback;
     public float knockbackDamping = 8f;
     public float knockBackForce = 500f;
     public float knockUpForce = 10f;
@@ -124,10 +125,10 @@ public class PlayerMovement : MonoBehaviour
             playerVelocity.y += gravity * Time.deltaTime * TimeManager.Instance.time_Scaler;
         controller.Move(playerVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
 
-        if (impactVelocity.sqrMagnitude > 0.01f)
+        if (impactVelocity.sqrMagnitude > 0.01f && can_Knockback)
         {
-            controller.Move(impactVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
-            impactVelocity = Vector3.Lerp(impactVelocity, Vector3.zero, knockbackDamping * TimeManager.Instance.time_Scaler);
+            //controller.Move(impactVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
+            //impactVelocity = Vector3.Lerp(impactVelocity, Vector3.zero, knockbackDamping * TimeManager.Instance.time_Scaler);
         }
         else
         {
@@ -178,6 +179,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void ApplyKnockback(Vector3 direction, float force, float upwardLift = 0f)
     {
+        if(!can_Knockback) { return; }
         direction.y = 0f;
         direction.Normalize();
 
@@ -233,9 +235,9 @@ public class PlayerMovement : MonoBehaviour
         Entity entity = collision.gameObject.GetComponent<Entity>();
         if (entity == null) { return; }
 
-        if (entity.faction != faction)
+        if (entity.faction != faction && can_Knockback)
         {
-            ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
+            //ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
         }
     }
 
@@ -244,9 +246,9 @@ public class PlayerMovement : MonoBehaviour
         Entity entity = other.gameObject.GetComponent<Entity>();
         if (entity == null) { return; }
 
-        if (entity.faction != faction)
+        if (entity.faction != faction && can_Knockback)
         {
-            ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
+            //ApplyKnockback(Vector3.back, knockBackForce, knockUpForce);
         }
     }
 }
