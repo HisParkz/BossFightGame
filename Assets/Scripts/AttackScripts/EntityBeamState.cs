@@ -23,8 +23,6 @@ public class EntityBeamState : EntityState
 
     public override void Tick(float deltaTime)
     {
-        float current_TimeScaler = TimeManager.Instance.time_Scaler;
-
         if(timer < entity.beam_Delay)
         {
             timer += Time.deltaTime;

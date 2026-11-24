@@ -80,7 +80,7 @@ public class Entity : MonoBehaviour
         Quaternion targetRotation = Quaternion.LookRotation(newDirection);
         transform.rotation = targetRotation;
 
-        rb.AddForce(newDirection * moveSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler, ForceMode.Impulse);
+        rb.AddForce(newDirection * moveSpeed * Time.deltaTime, ForceMode.Impulse);
         PlaySFX();
     }
     public void PlaySFX()

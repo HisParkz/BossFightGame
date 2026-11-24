@@ -4,12 +4,11 @@ using UnityEngine;
 using UnityEngine.UI;
 
 public class DialogueTrigger : MonoBehaviour {
-
-	public Dialogue dialogue;
+	public DialogueSet dialogueSet;
 
     public void TriggerDialogue ()
 	{
-		FindObjectOfType<DialogueManager>().StartDialogue(dialogue);
+		FindObjectOfType<DialogueManager>().StartDialogue(dialogueSet.dialogue);
 	}
 
 }

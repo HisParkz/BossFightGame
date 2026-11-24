@@ -144,7 +144,7 @@ public class HealthSystem : MonoBehaviour
         float timeElapsed = 0f;
         while (timeElapsed < bar_Duration)
         {
-            timeElapsed += Time.deltaTime * TimeManager.Instance.time_Scaler;
+            timeElapsed += Time.deltaTime;
             float t = Mathf.Clamp01(timeElapsed / bar_Duration);
 
             slider.value = Mathf.Lerp(start_Health, end_Health, t);

@@ -144,7 +144,7 @@ public class LerpingUIScript : MonoBehaviour
                 {
                     if (current_Index < position_List.Count)
                     {
-                        elapsedTime += Time.deltaTime;
+                        elapsedTime += Time.unscaledDeltaTime;
                         float linearT = Mathf.Clamp01(elapsedTime / position_Current_duration);
                         float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -168,7 +168,7 @@ public class LerpingUIScript : MonoBehaviour
                 {
                     if (current_Index < position_List.Count)
                     {
-                        elapsedTime += Time.deltaTime;
+                        elapsedTime += Time.unscaledDeltaTime;
                         float linearT = Mathf.Clamp01(elapsedTime / position_Current_duration);
                         float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -202,7 +202,7 @@ public class LerpingUIScript : MonoBehaviour
                 {
                     if (current_Index < rotation_List.Count)
                     {
-                        elapsedTime += Time.deltaTime;
+                        elapsedTime += Time.unscaledDeltaTime;
                         float linearT = Mathf.Clamp01(elapsedTime / rotation_Current_duration);
                         float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -226,7 +226,7 @@ public class LerpingUIScript : MonoBehaviour
                 {
                     if (current_Index < rotation_List.Count)
                     {
-                        elapsedTime += Time.deltaTime;
+                        elapsedTime += Time.unscaledDeltaTime;
                         float linearT = Mathf.Clamp01(elapsedTime / rotation_Current_duration);
                         float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -261,7 +261,7 @@ public class LerpingUIScript : MonoBehaviour
                     {
                         if (current_Index < size_List.Count)
                         {
-                            elapsedTime += Time.deltaTime;
+                            elapsedTime += Time.unscaledDeltaTime;
                             float linearT = Mathf.Clamp01(elapsedTime / size_Current_duration);
                             float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -286,7 +286,7 @@ public class LerpingUIScript : MonoBehaviour
                 {
                     if (current_Index < size_List.Count)
                     {
-                        elapsedTime += Time.deltaTime;
+                        elapsedTime += Time.unscaledDeltaTime;
                         float linearT = Mathf.Clamp01(elapsedTime / size_Current_duration);
                         float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 
@@ -315,7 +315,7 @@ public class LerpingUIScript : MonoBehaviour
 
         while (elapsedTime < duration)
         {
-            elapsedTime += Time.deltaTime;
+            elapsedTime += Time.unscaledDeltaTime;
             float linearT = Mathf.Clamp01(elapsedTime / duration);
             float smoothT = Mathf.SmoothStep(0f, 1f, linearT);
 

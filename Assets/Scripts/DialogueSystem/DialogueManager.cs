@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
 
 public class DialogueManager : MonoBehaviour
@@ -25,6 +26,7 @@ public class DialogueManager : MonoBehaviour
     private int currentNodeIndex = 0;
     private bool isTyping = false;
 
+    public UnityEvent event_EndDialogue;
     void Start()
     {
         // Hide choice panel OnStart
@@ -170,6 +172,7 @@ public class DialogueManager : MonoBehaviour
         {
             animator.CrossFadeInFixedTime("End_Text", 0.15f);
         }
+        event_EndDialogue?.Invoke();
     }
     void UpdateSprite(Sprite newSprite)
     {

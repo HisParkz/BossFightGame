@@ -10,10 +10,9 @@ public class EntityWaveState : EntityState
     }
     public override void Tick(float deltaTime)
     {
-        float currentScaler = TimeManager.Instance.time_Scaler;
         if (entity.rb != null)
         {
-            Vector3 targetVelocity = entity.direction * entity.moveSpeed * currentScaler;
+            Vector3 targetVelocity = entity.direction * entity.moveSpeed * Time.deltaTime;
 
             entity.rb.linearVelocity = targetVelocity;
         }

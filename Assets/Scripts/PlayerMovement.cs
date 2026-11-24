@@ -112,18 +112,18 @@ public class PlayerMovement : MonoBehaviour
             if (!is_LockTarget)
             {
                 Quaternion targetRotation = Quaternion.LookRotation(moveDirection);
-                transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
+                transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime);
             }
             
-            controller.Move(moveDirection * moveSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
+            controller.Move(moveDirection * moveSpeed * Time.deltaTime);
         }
         else
         {
             currentMovementState = MovementState.Idle;
         }
 
-            playerVelocity.y += gravity * Time.deltaTime * TimeManager.Instance.time_Scaler;
-        controller.Move(playerVelocity * Time.deltaTime * TimeManager.Instance.time_Scaler);
+            playerVelocity.y += gravity * Time.deltaTime;
+        controller.Move(playerVelocity * Time.deltaTime);
 
         if (impactVelocity.sqrMagnitude > 0.01f && can_Knockback)
         {
@@ -166,7 +166,7 @@ public class PlayerMovement : MonoBehaviour
 
         while (Time.time < startTime + dashDuration) // while Dashing
         {
-            controller.Move(dashDirection * dashSpeed * Time.deltaTime * TimeManager.Instance.time_Scaler);
+            controller.Move(dashDirection * dashSpeed * Time.deltaTime);
 
             playerVelocity.y = gravity * 0.2f * Time.deltaTime;
             controller.Move(playerVelocity * Time.deltaTime);

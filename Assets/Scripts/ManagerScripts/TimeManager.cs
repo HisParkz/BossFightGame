@@ -3,7 +3,7 @@ using UnityEngine;
 public class TimeManager : MonoBehaviour
 {
     public static TimeManager Instance { get; private set; }
-    public float time_Scaler = 1f;
+
     public float default_Time = 1f;
     public float freeze_Time = 0f;
     public float slow_Time = 0.25f;
@@ -32,7 +32,7 @@ public class TimeManager : MonoBehaviour
     }
     public bool IfPause()
     {
-        if(time_Scaler <= 0)
+        if(Time.timeScale <= 0)
         {
             return true;
         }
@@ -40,18 +40,18 @@ public class TimeManager : MonoBehaviour
     }
     public void OnDefaultTime()
     {
-        time_Scaler = default_Time;
+        Time.timeScale = default_Time;
     }
     public void OnFreezeTime()
     {
-        time_Scaler = freeze_Time;
+        Time.timeScale = freeze_Time;
     }
     public void OnSlowTime()
     {
-        time_Scaler = slow_Time;
+        Time.timeScale = slow_Time;
     }
     public void OnFastTime()
     {
-        time_Scaler = fast_Time;
+        Time.timeScale = fast_Time;
     }
 }
