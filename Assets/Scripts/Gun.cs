@@ -7,20 +7,19 @@ public class Gun : MonoBehaviour
     [SerializeField] private ParticleSystem ShootingSystem;
     [SerializeField] private Transform BulletSpawnPoint;
     [SerializeField] private ParticleSystem ImpactParticleSystem;
-    [SerializeField] private TrailRenderer BulletTrail;
     [SerializeField] private float ShootDelay = 0.1f;
-    [SerializeField] private float Speed = 100;
+    [SerializeField] private float Speed = 100f;
     [SerializeField] private LayerMask Mask;
     [SerializeField] private bool BouncingBullets;
     [SerializeField] private float BounceDistance = 10f;
+    [SerializeField] private ObjectPoolTemplate pool;
 
     private float LastShootTime;
 
-    [SerializeField] private ObjectPoolTemplate pool;
-
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0) && !TimeManager.Instance.IfPause())
+        bool isPaused = TimeManager.Instance != null && TimeManager.Instance.IfPause();
+        if (Input.GetMouseButtonDown(0) && !isPaused)
         {
             Shoot();
         }
@@ -28,87 +27,106 @@ public class Gun : MonoBehaviour
 
     public void Shoot()
     {
-        if (LastShootTime + ShootDelay < Time.time)
+        if (Time.time < LastShootTime + ShootDelay) return;
+
+        LastShootTime = Time.time;
+
+        if (ShootingSystem != null)
         {
-            //ShootingSystem.Play();
+            ShootingSystem.Play();
+        }
 
-            Vector3 direction = transform.forward;
+        SoundManager.PlaySound(SoundType.Shoot, SoundManager.instance.GetSource());
 
+        TrailRenderer trail = GetTrail();
+        if (trail == null) return;
 
-            TrailRenderer trail = GeTrail(); if(trail == null) { return; }
+        Vector3 origin = BulletSpawnPoint.position;
+        Vector3 direction = BulletSpawnPoint.forward;
 
-            if (Physics.Raycast(BulletSpawnPoint.position, direction, out RaycastHit hit, float.MaxValue, Mask))
-            {
-                StartCoroutine(SpawnTrail(trail, hit.point, hit.normal, BounceDistance, true));
-            }
-            else
-            {
-                StartCoroutine(SpawnTrail(trail, BulletSpawnPoint.position + direction * 100, Vector3.zero, BounceDistance, false));
-            }
-
-            LastShootTime = Time.time;
+        if (Physics.Raycast(origin, direction, out RaycastHit hit, float.MaxValue, Mask))
+        {
+            StartCoroutine(SpawnTrail(trail, hit.point, hit.normal, BounceDistance, true));
+        }
+        else
+        {
+            StartCoroutine(SpawnTrail(trail, origin + direction * 100f, Vector3.zero, BounceDistance, false));
         }
     }
 
-    private IEnumerator SpawnTrail(TrailRenderer Trail, Vector3 HitPoint, Vector3 HitNormal, float BounceDistance, bool MadeImpact)
+    private IEnumerator SpawnTrail(TrailRenderer trail, Vector3 hitPoint, Vector3 hitNormal, float remainingBounceDistance, bool madeImpact)
     {
-        SoundManager.PlaySound(SoundType.Shoot, SoundManager.instance.GetSource());
+        Vector3 startPosition = trail.transform.position;
+        Vector3 incomingDirection = (hitPoint - startPosition).normalized;
 
-        Vector3 startPosition = Trail.transform.position;
-        Vector3 direction = (HitPoint - Trail.transform.position).normalized;
-
-        float distance = Vector3.Distance(Trail.transform.position, HitPoint);
+        float distance = Vector3.Distance(startPosition, hitPoint);
         float startingDistance = distance;
 
-        while (distance > 0)
+        if (startingDistance > 0.001f)
         {
-            Trail.transform.position = Vector3.Lerp(startPosition, HitPoint, 1 - (distance / startingDistance));
-            distance -= Time.deltaTime * Speed;
-
-            yield return null;
+            while (distance > 0f)
+            {
+                float progress = 1f - (distance / startingDistance);
+                trail.transform.position = Vector3.Lerp(startPosition, hitPoint, progress);
+                distance -= Time.deltaTime * Speed;
+                yield return null;
+            }
         }
 
-        Trail.transform.position = HitPoint;
+        trail.transform.position = hitPoint;
 
-        if (MadeImpact)
+        if (madeImpact)
         {
-            //Instantiate(ImpactParticleSystem, HitPoint, Quaternion.LookRotation(HitNormal));
-
-            if (BouncingBullets && BounceDistance > 0)
+            if (BouncingBullets && remainingBounceDistance > 0.01f)
             {
-                Vector3 bounceDirection = Vector3.Reflect(direction, HitNormal);
+                Vector3 bounceDirection = Vector3.Reflect(incomingDirection, hitNormal).normalized;
+                Vector3 bounceOrigin = hitPoint + hitNormal * 0.01f;
 
-                if (Physics.Raycast(HitPoint, bounceDirection, out RaycastHit hit, BounceDistance, Mask))
+                if (Physics.Raycast(bounceOrigin, bounceDirection, out RaycastHit bounceHit, remainingBounceDistance, Mask))
                 {
+                    float traveled = Vector3.Distance(hitPoint, bounceHit.point);
                     yield return StartCoroutine(SpawnTrail(
-                        Trail,
-                        hit.point,
-                        hit.normal,
-                        BounceDistance - Vector3.Distance(hit.point, HitPoint),
+                        trail,
+                        bounceHit.point,
+                        bounceHit.normal,
+                        remainingBounceDistance - traveled,
                         true
                     ));
+                    yield break;
                 }
                 else
                 {
-                    yield return StartCoroutine(SpawnTrail(Trail,HitPoint + bounceDirection * BounceDistance, Vector3.zero, 0, false));
+                    yield return StartCoroutine(SpawnTrail(
+                        trail,
+                        hitPoint + bounceDirection * remainingBounceDistance,
+                        Vector3.zero,
+                        0f,
+                        false
+                    ));
+                    yield break;
                 }
             }
         }
 
-        Trail.gameObject.SetActive(false);
-        Trail.transform.position = BulletSpawnPoint.transform.position;
+        trail.Clear();
+        trail.gameObject.SetActive(false);
+        trail.transform.position = BulletSpawnPoint.position;
     }
 
-    private TrailRenderer GeTrail()
+    private TrailRenderer GetTrail()
     {
-        for (int i =0; i < pool.objects_List.Count; i++)
+        for (int i = 0; i < pool.objects_List.Count; i++)
         {
-            if (!pool.objects_List[i].activeInHierarchy)
+            GameObject obj = pool.objects_List[i];
+            if (!obj.activeInHierarchy)
             {
-                TrailRenderer trail = pool.objects_List[i].GetComponent<TrailRenderer>();
-                trail.transform.position = BulletSpawnPoint.transform.position;
-                trail.gameObject.SetActive(true);
-                if (trail != null) { return trail; }
+                TrailRenderer trail = obj.GetComponent<TrailRenderer>();
+                if (trail == null) continue;
+
+                trail.transform.position = BulletSpawnPoint.position;
+                obj.SetActive(true);
+                trail.Clear();
+                return trail;
             }
         }
         return null;

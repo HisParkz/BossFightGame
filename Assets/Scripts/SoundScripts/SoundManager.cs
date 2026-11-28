@@ -58,12 +58,29 @@ namespace SmallHedge.SoundManager
             AudioClip randomClip = clips[UnityEngine.Random.Range(0, clips.Length)];
 
             // If no source is provided, use the global one
-            AudioSource activeSource = source != null ? source : instance.audioSource;
+            AudioSource activeSource = source != null ? source : instance.GetSource();
 
             //activeSource.outputAudioMixerGroup = soundList.mixer;
             activeSource.outputAudioMixerGroup = instance.sfx_Group;
             activeSource.clip = randomClip;
             activeSource.volume = volume * soundList.volume;
+            activeSource.pitch = pitch;
+
+            // We use .Play() instead of .PlayOneShot() if we want the ability to Stop it later
+            activeSource.Play();
+        }
+
+        public static void PlaySoundWithoutSoundType(AudioClip sound, AudioSource source = null, float volume = 1, float pitch = 1)
+        {
+            pitch = UnityEngine.Random.Range(0.5f, 1.5f);
+
+            // If no source is provided, use the global one
+            AudioSource activeSource = source != null ? source : instance.GetSource();
+
+            //activeSource.outputAudioMixerGroup = soundList.mixer;
+            activeSource.outputAudioMixerGroup = instance.sfx_Group;
+            activeSource.clip = sound;
+            activeSource.volume = volume;
             activeSource.pitch = pitch;
 
             // We use .Play() instead of .PlayOneShot() if we want the ability to Stop it later
