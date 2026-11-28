@@ -4,6 +4,7 @@ using UnityEngine;
 [RequireComponent(typeof(Camera))]
 public class CameraFollow : MonoBehaviour
 {
+
     [Header("Follow Settings")]
     public bool is_Follow = true;
     [Tooltip("Speed at which the camera moves toward the target position.")]
