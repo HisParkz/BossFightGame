@@ -20,6 +20,8 @@ public class Enemy : MonoBehaviour
     public List<AttackSystem> attackSystem_List;
     public AttackSystem current_AttackSystem;
 
+    [SerializeField] private Animator animator;
+
     public float Idle_Duration {get { return idle_Duration; }private set { idle_Duration = value; }}
     public float Attack_Duration { get { return attack_Duration; } private set { attack_Duration = value; } }
     public float Attack_Rate { get { return attack_Rate; } private set { attack_Rate = value; } }
@@ -49,5 +51,11 @@ public class Enemy : MonoBehaviour
     {
         current_State = new EnemyDeadState(this);
         current_State.Enter();
+    }
+
+    public void PlayAnim(string stateName)
+    {
+        if(animator == null) { return; }
+        animator.CrossFade(stateName,0.2f);
     }
 }

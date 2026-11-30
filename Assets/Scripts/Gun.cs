@@ -77,6 +77,7 @@ public class Gun : MonoBehaviour
 
         if (madeImpact)
         {
+            Instantiate(ImpactParticleSystem, hitPoint, Quaternion.LookRotation(hitPoint));
             if (BouncingBullets && remainingBounceDistance > 0.01f)
             {
                 Vector3 bounceDirection = Vector3.Reflect(incomingDirection, hitNormal).normalized;

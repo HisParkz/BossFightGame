@@ -14,6 +14,7 @@ public class EnemyAttackState : EnemyState
 
         if (enemy.attackSystem_List == null || enemy.attackSystem_List.Count <= 0) { return; }
         enemy.current_AttackSystem = enemy.attackSystem_List[Random.Range(0,enemy.attackSystem_List.Count)];
+        enemy.PlayAnim("Attack");
     }
     public override void Tick(float delta)
     {
