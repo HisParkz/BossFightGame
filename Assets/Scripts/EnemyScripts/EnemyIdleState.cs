@@ -10,7 +10,6 @@ public class EnemyIdleState : EnemyState
     {
         Debug.Log("Enemy : Enter Idle state");
         timer = enemy.Idle_Duration;
-        enemy.PlayAnim("Idle");
     }
     public override void Tick(float delta)
     {
